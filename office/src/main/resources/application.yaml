@@ -1,0 +1,27 @@
+server:
+  port: 8083
+
+spring:
+
+  kafka:
+    bootstrap-servers: localhost:29092
+    template:
+      default-topic: officeRoutes
+    consumer:
+      group-id: OfficeGroupId
+      auto-offset-reset: latest
+
+application:
+  ports:
+    - name: "Port 1"
+      x: 10
+      y: 10
+    - name: "Port 2"
+      x: 80
+      y: 80
+    - name: "Port 3"
+      x: 10
+      y: 80
+    - name: "Port 4"
+      x: 80
+      y: 10
